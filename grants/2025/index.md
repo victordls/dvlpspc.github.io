@@ -4,8 +4,7 @@ layout: default
 
 ## December 2026
 
-Progress updates from our Fall 2025 grant-funded projects are now available! [Explore the latest project updates.](/grants/2025/updates/)
-
+Our [2026 Grants Update](/grants/2026/) is now available! Explore the progress, accomplishments, and open-source resources from projects supported through DevelopSpace's grants program since its launch in 2025.
 
 ## November 11, 2025
 
